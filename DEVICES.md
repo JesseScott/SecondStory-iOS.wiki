@@ -1,13 +1,4 @@
 
-Nexus 4
-* Owner: TOA
-* OS: 4.4.4
-* Latest Content: Yes
-* Latest Build: Yes
-* Latest Config: Yes
-
----
-
 iPod Touch 
 * Owner: Jesse
 * OS: 8.3
